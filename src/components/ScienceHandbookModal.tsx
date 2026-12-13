@@ -22,7 +22,7 @@ export const ScienceHandbookModal: React.FC<ScienceHandbookModalProps> = ({
               <BookOpen className="w-4 h-4" />
             </div>
             <div>
-              <h2 className="font-bold text-base text-teal-300">《缺氧》底層物理引擎科學手冊</h2>
+              <h2 className="font-bold text-base text-teal-300">《氣泡殖民地》底層物理引擎科學手冊</h2>
               <p className="text-xs text-slate-400">Thermodynamics & Cellular Automata Engine Guide</p>
             </div>
           </div>
@@ -177,7 +177,7 @@ export const ScienceHandbookModal: React.FC<ScienceHandbookModalProps> = ({
               <span>8. 複製人（小人）呼吸與體溫機制</span>
             </div>
             <p>
-              複製人（例如米普 Meep 與泡泡 Bubbles）在平台巡邏時，會自動吸入身邊的氧氣（O₂），並呼出 37°C 的二氧化碳（CO₂）。如果置身於真空、水底或二氧化碳坑中，呼吸條會持續下降；若歸零則會進入窒息危險狀態！小人身體亦會自然散發 37°C 體溫。
+              複製人（例如豆豆 Bean 與圓圓 Pip）在平台巡邏時，會自動吸入身邊的氧氣（O₂），並呼出 37°C 的二氧化碳（CO₂）。如果置身於真空、水底或二氧化碳坑中，呼吸條會持續下降；若歸零則會進入窒息危險狀態！小人身體亦會自然散發 37°C 體溫。
             </p>
           </div>
 

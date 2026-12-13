@@ -1136,7 +1136,7 @@ function renderDuplicant(
   }
 
   ctx.save();
-  // Mini Duplicant (Meep / Bubbles)
+  // Mini Duplicant (Bean / Pip)
   const cx = px + s / 2;
   const cy = py + s / 2;
   const dupeRadius = Math.max(3, s * 0.45);

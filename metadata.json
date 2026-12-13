@@ -1,6 +1,5 @@
 {
-  "name": "Oxygen Not Included Physics Sandbox",
-  "description": "2D cellular automata thermodynamics, fluid mechanics, gas diffusion, and pipe network simulation inspired by Oxygen Not Included (缺氧).",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "氣泡殖民地 Airlock Colony | 流體熱力學模擬",
+  "description": "原創地底殖民流體沙盒：氣體擴散、液體流動、熱傳導、氧氣與二氧化碳循環，觀察小人呼吸與體溫。",
+  "requestFramePermissions": []
 }

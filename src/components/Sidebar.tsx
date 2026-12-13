@@ -370,7 +370,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             onClick={() => onSetTool('spawn_dupe')}
             icon="👤"
             label="召喚複製人"
-            sub="添加米普小人"
+            sub="添加豆豆小人"
             highlight="green"
           />
         </div>

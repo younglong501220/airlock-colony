@@ -267,7 +267,7 @@ export default function App() {
 
       // Duplicant special spawn tool
       if (currentTool === 'spawn_dupe') {
-        const names = ['米普 (Meep)', '泡泡 (Bubbles)', '尼古拉 (Nikola)', '哈桑 (Hassan)'];
+        const names = ['豆豆 (Bean)', '圓圓 (Pip)', '阿索 (Sol)', '露卡 (Luka)'];
         const colors = ['#4fd1c5', '#f6ad55', '#fc8181', '#63b3ed'];
         const idx = world.duplicants.length % names.length;
         world.duplicants.push({

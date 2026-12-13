@@ -215,7 +215,7 @@ export function loadDefaultHabitat(world: SimulationWorld) {
   world.duplicants = [
     {
       id: 'dupe-1',
-      name: '米普 (Meep)',
+      name: '豆豆 (Bean)',
       x: 18,
       y: 27,
       vx: 0.4,
@@ -228,7 +228,7 @@ export function loadDefaultHabitat(world: SimulationWorld) {
     },
     {
       id: 'dupe-2',
-      name: '泡泡 (Bubbles)',
+      name: '圓圓 (Pip)',
       x: 28,
       y: 15,
       vx: -0.3,
@@ -542,7 +542,7 @@ export function loadGasFilterAutomationPreset(world: SimulationWorld) {
   world.duplicants = [
     {
       id: 'dupe-1',
-      name: '米普 (Meep)',
+      name: '豆豆 (Bean)',
       x: 18,
       y: 23,
       vx: 0.25,
@@ -610,7 +610,7 @@ export function loadElectrolyzerSPOMPreset(world: SimulationWorld) {
   world.duplicants = [
     {
       id: 'dupe-1',
-      name: '米普 (Meep)',
+      name: '豆豆 (Bean)',
       x: 60,
       y: 37,
       vx: 0,
@@ -753,7 +753,7 @@ export function loadGreenhouseAndAirCirculationPreset(world: SimulationWorld) {
   world.duplicants = [
     {
       id: 'dupe-1',
-      name: '米普 (Meep)',
+      name: '豆豆 (Bean)',
       x: 16,
       y: 43,
       vx: 0.25,
@@ -766,7 +766,7 @@ export function loadGreenhouseAndAirCirculationPreset(world: SimulationWorld) {
     },
     {
       id: 'dupe-2',
-      name: '泡泡 (Bubbles)',
+      name: '圓圓 (Pip)',
       x: 36,
       y: 43,
       vx: -0.22,

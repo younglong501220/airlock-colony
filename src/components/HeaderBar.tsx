@@ -76,7 +76,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
           <div>
             <div className="flex items-center gap-2">
               <h1 className="font-bold text-base tracking-wide text-teal-400 leading-none">
-                缺氧物理引擎模擬器
+                氣泡殖民地物理引擎模擬器
               </h1>
               <span className="text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 border border-slate-700 font-mono">
                 ONI Lab
