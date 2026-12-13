@@ -528,7 +528,8 @@ export default function App() {
       />
 
       {/* Main Workspace Layout */}
-      <div className="flex flex-1 min-h-0 relative">
+      {/* 手機直向改成上下排列：模擬畫面在上、工具列在下（可捲動） */}
+      <div className="flex flex-col md:flex-row flex-1 min-h-0 relative">
         {/* Left Interactive Tool Sidebar */}
         <Sidebar
           currentTool={currentTool}
@@ -538,17 +539,22 @@ export default function App() {
         />
 
         {/* Center Simulation Canvas Container */}
-        <div className="flex-1 bg-black flex items-center justify-center relative overflow-hidden p-2 select-none">
+        <div className="order-first md:order-none flex-1 min-h-0 bg-black flex items-center justify-center relative overflow-hidden p-2 select-none">
           <div className="relative border border-slate-700/80 rounded-lg shadow-2xl overflow-hidden bg-slate-950">
             <canvas
               ref={canvasRef}
               width={worldRef.current.width * CELL_SIZE}
               height={worldRef.current.height * CELL_SIZE}
-              onMouseDown={handleCanvasMouseDown}
-              onMouseMove={handleCanvasMouseMove}
-              onMouseUp={handleCanvasMouseUp}
-              onMouseLeave={handleCanvasMouseLeave}
-              className="cursor-crosshair block max-w-full max-h-[calc(100vh-80px)] object-contain"
+              onPointerDown={(e) => {
+                // 觸控時鎖定指標，手指拖曳也能連續放置
+                e.currentTarget.setPointerCapture?.(e.pointerId);
+                handleCanvasMouseDown(e);
+              }}
+              onPointerMove={handleCanvasMouseMove}
+              onPointerUp={handleCanvasMouseUp}
+              onPointerCancel={handleCanvasMouseUp}
+              onPointerLeave={handleCanvasMouseLeave}
+              className="cursor-crosshair block max-w-full max-h-[calc(68svh-250px)] md:max-h-[calc(100vh-80px)] object-contain touch-none"
               style={{ imageRendering: 'pixelated' }}
             />
 

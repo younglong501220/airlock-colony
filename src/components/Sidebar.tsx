@@ -34,7 +34,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   const currentMaterial = MATERIALS[currentTool as MaterialKey];
 
   return (
-    <aside className="w-72 bg-slate-900 border-r border-slate-700/80 p-3 flex flex-col gap-3.5 select-none overflow-y-auto z-10 text-xs">
+    <aside className="w-full md:w-72 h-[32svh] md:h-auto shrink-0 bg-slate-900 border-t md:border-t-0 md:border-r border-slate-700/80 p-3 flex flex-col gap-3.5 select-none overflow-y-auto z-10 text-xs">
       {/* 1. Solids Building */}
       <div className="bg-slate-800/80 border border-slate-700/80 rounded-lg p-2.5">
         <div className="flex items-center gap-1.5 text-teal-400 font-semibold mb-2 tracking-wide uppercase text-[11px]">
